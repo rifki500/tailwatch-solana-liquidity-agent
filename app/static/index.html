@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TailWatch — Solana long-tail liquidity sentinel</title>
+<style>
+:root{--bg:#0a0e14;--card:#121926;--line:#1f2a3d;--tx:#e6edf7;--mut:#8fa3bd;
+--grn:#2ee6a8;--amb:#ffb454;--org:#ff7a59;--red:#ff4d6d;--blu:#4da3ff;--pur:#9d7bff}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(1100px 500px at 80% -10%,#16283f 0,var(--bg) 60%);
+color:var(--tx);font:15px/1.5 ui-sans-serif,system-ui,Segoe UI,Roboto,sans-serif}
+.wrap{max-width:1240px;margin:0 auto;padding:26px 22px 60px}
+h1{font-size:34px;margin:0;letter-spacing:-.5px}h1 .t{color:var(--grn)}
+.sub{color:var(--mut);max-width:760px;margin:6px 0 0}
+.banner{margin:18px 0;padding:10px 14px;border:1px solid #6b5518;background:#241c07;
+color:#ffd97a;border-radius:10px;font-weight:600;font-size:13.5px}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+button{background:var(--grn);border:0;color:#04241a;font-weight:700;padding:11px 18px;
+border-radius:10px;cursor:pointer;font-size:14px}button:hover{filter:brightness(1.1)}
+button.ghost{background:#1a2538;color:var(--tx);border:1px solid var(--line)}
+.grid{display:grid;grid-template-columns:1.55fr 1fr;gap:16px;margin-top:16px}
+@media(max-width:900px){.grid{grid-template-columns:1fr}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+.card h2{font-size:13px;text-transform:uppercase;letter-spacing:1.4px;color:var(--mut);margin:0 0 12px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:16px}
+.stat b{font-size:26px;display:block}.stat span{color:var(--mut);font-size:12px;text-transform:uppercase;letter-spacing:1px}
+table{width:100%;border-collapse:collapse;font-size:13.5px}
+td,th{padding:8px 6px;border-bottom:1px solid var(--line);text-align:right}
+td:first-child,th:first-child{text-align:left}tr.asset{cursor:pointer}tr.asset:hover{background:#17223a}
+tr.sel{background:#182a47}.sym{font-weight:800}.mut{color:var(--mut);font-size:12px}
+.bar{height:7px;background:#0c1320;border-radius:4px;min-width:90px;overflow:hidden}
+.bar i{display:block;height:100%;border-radius:4px}
+.pill{font-size:11px;font-weight:800;padding:3px 9px;border-radius:20px;letter-spacing:.4px}
+.HOLD{background:#07301f;color:var(--grn)}.WATCH{background:#33260a;color:var(--amb)}
+.INVESTIGATE{background:#3a1c10;color:var(--org)}.REDUCE_RISK{background:#3d0f1c;color:var(--red)}
+.sig{margin:9px 0}.sig .lab{display:flex;justify-content:space-between;font-size:13px}
+.ev{color:var(--mut);font-size:12.5px}
+.tl{max-height:420px;overflow:auto}.tl div{padding:8px 0;border-bottom:1px solid var(--line);font-size:13px}
+.k{font-size:10.5px;font-weight:800;letter-spacing:1px;padding:2px 7px;border-radius:5px;margin-right:7px}
+.k-perceive{background:#10263f;color:var(--blu)}.k-decision{background:#3a1c10;color:var(--org)}
+.k-evaluation{background:#241a45;color:var(--pur)}
+input{background:#0c1320;border:1px solid var(--line);color:var(--tx);border-radius:10px;
+padding:11px 13px;flex:1;min-width:260px;font-family:ui-monospace,monospace;font-size:13px}
+pre{white-space:pre-wrap;font-size:12.5px;color:var(--mut);max-height:300px;overflow:auto}
+.loop{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.loop span{border:1px solid var(--line);background:#101827;padding:6px 12px;border-radius:20px;font-size:12.5px;color:var(--mut)}
+.loop b{color:var(--tx)}footer{color:var(--mut);font-size:12.5px;margin-top:22px}
+a{color:var(--blu)}
+</style></head><body><div class="wrap">
+<h1>Tail<span class="t">Watch</span></h1>
+<p class="sub">A read-only AI agent that guards the exit, not the entry. It watches Solana
+long-tail pools for shrinking liquidity, wash volume and concentration, explains every
+decision, journals a falsifiable prediction — then grades itself on the next snapshot.
+It never trades and never touches keys.</p>
+<div class="loop"><span><b>1 Perceive</b> CoinGecko onchain + Solana RPC</span><span>→</span>
+<span><b>2 Analyse</b> 6 explainable signals</span><span>→</span>
+<span><b>3 Decide</b> hold / watch / investigate / reduce-risk</span><span>→</span>
+<span><b>4 Evaluate</b> Brier score vs base rate</span></div>
+<div class="banner" id="banner">loading…</div>
+<div class="row">
+<button id="step">▶ Run one agent step</button>
+<button class="ghost" id="replay">⏩ Replay all snapshots</button>
+<button class="ghost" id="reset">↺ Reset</button>
+<span class="mut" id="progress"></span></div>
+<div class="stats">
+<div class="card stat"><span>Book risk</span><b id="s-risk">—</b><span class="mut" id="s-risk2"></span></div>
+<div class="card stat"><span>Concentration (HHI)</span><b id="s-hhi">—</b><span class="mut" id="s-hhi2"></span></div>
+<div class="card stat"><span>Agent Brier score</span><b id="s-brier">—</b><span class="mut" id="s-brier2">grade predictions by stepping</span></div>
+<div class="card stat"><span>Alerts that were right</span><b id="s-alerts">—</b><span class="mut" id="s-alerts2"></span></div>
+</div>
+<div class="grid">
+<div>
+<div class="card"><h2>Tracked pools — click a row for evidence</h2><div id="assets">
+<p class="mut">Press “Run one agent step”. Each step consumes one 6-hour snapshot,
+grades the previous step's predictions first, then decides again.</p></div></div>
+<div class="card" style="margin-top:16px"><h2>Why? Evidence per decision</h2>
+<div id="detail"><p class="mut">No asset selected yet.</p></div></div>
+</div>
+<div>
+<div class="card"><h2>Agent loop timeline</h2><div class="tl" id="timeline">
+<p class="mut">Decisions and self-grades will appear here.</p></div></div>
+<div class="card" style="margin-top:16px"><h2>Live read-only wallet check (Solana)</h2>
+<p class="mut">Paste any <b>public</b> Solana address. Holdings come from Solana JSON-RPC
+(finalized, slot recorded); with a CoinGecko key in <code>.env</code> each mint also gets
+onchain liquidity, authority and holder risk flags. Nothing is signed or stored.</p>
+<div class="row"><input id="addr" placeholder="Public Solana address (base58)">
+<button class="ghost" id="wallet">Check</button></div><pre id="walletout"></pre></div>
+</div></div>
+<footer id="foot"></footer></div>
+<script>
+const $=id=>document.getElementById(id);
+const money=v=>v==null?"—":"$"+Math.round(v).toLocaleString();
+const pct=v=>(v>=0?"+":"")+(v*100).toFixed(1)+"%";
+const color=s=>s>=62?"var(--red)":s>=45?"var(--org)":s>=30?"var(--amb)":"var(--grn)";
+let state=null,selected=null;
+async function call(path,body){const r=await fetch(path,{method:body?"POST":"GET",
+ headers:{"Content-Type":"application/json"},body:body?JSON.stringify(body):undefined});
+ return r.json()}
+function render(s){state=s;
+ $("banner").textContent=(s.synthetic?"⚠ DEMO MODE — ":"")+s.data_label+
+  "  ·  "+s.portfolio_label+"  ·  source: "+s.source;
+ $("progress").textContent=s.cursor<0?`${s.snapshot_count} snapshots ready`:
+  `snapshot ${s.cursor+1}/${s.snapshot_count} · ${s.current.timestamp}`+(s.finished?" · replay finished":"");
+ const e=s.evaluation;
+ if(e.graded){$("s-brier").textContent=e.brier.toFixed(3);
+  $("s-brier2").textContent=`base-rate baseline ${e.baseline_brier.toFixed(3)} · ${e.graded} predictions graded`;
+  $("s-alerts").textContent=e.alerts?`${e.alert_hits}/${e.alerts}`:"0";
+  $("s-alerts2").textContent=`${e.missed_drops} drops missed while on HOLD`;}
+ if(!s.current)return;
+ const p=s.current.portfolio;
+ $("s-risk").textContent=p.weighted_risk+"/100";$("s-risk").style.color=color(p.weighted_risk);
+ $("s-risk2").textContent="weight-averaged pool risk";
+ $("s-hhi").textContent=p.hhi.toFixed(2);
+ $("s-hhi2").textContent=`${p.effective_positions} effective positions · largest ${(p.largest_weight*100).toFixed(0)}%`;
+ $("assets").innerHTML=`<table><tr><th>Pool</th><th>Liquidity</th><th>Δ window</th>
+  <th>Vol/Liq</th><th>Weight</th><th>Risk</th><th>Decision</th></tr>`+
+  s.current.assets.map(a=>`<tr class="asset ${a.id===selected?'sel':''}" data-id="${a.id}">
+   <td><span class="sym">${a.symbol}</span> <span class="mut">${a.archetype.replaceAll('_',' ')}</span></td>
+   <td>${money(a.market.liquidity_usd)}</td>
+   <td style="color:${a.features.liquidity_change_window<-.1?'var(--red)':'inherit'}">${pct(a.features.liquidity_change_window)}</td>
+   <td>${a.features.volume_liquidity_ratio.toFixed(2)}×</td>
+   <td>${(a.weight*100).toFixed(0)}%</td>
+   <td><div class="bar"><i style="width:${a.risk_score}%;background:${color(a.risk_score)}"></i></div>${a.risk_score}</td>
+   <td><span class="pill ${a.decision.action}">${a.decision.action.replace('_',' ')}</span></td></tr>`).join("")+"</table>";
+ document.querySelectorAll("tr.asset").forEach(r=>r.onclick=()=>{selected=r.dataset.id;render(state)});
+ const a=s.current.assets.find(x=>x.id===selected)||s.current.assets[0];selected=a.id;
+ $("detail").innerHTML=`<p><span class="sym" style="font-size:18px">${a.symbol}</span>
+   <span class="pill ${a.decision.action}">${a.decision.action.replace('_',' ')}</span>
+   <b> risk ${a.risk_score}/100</b></p>
+   <p class="ev">Journaled prediction: <b>${(a.decision.prediction.probability*100).toFixed(0)}%</b>
+   chance ${a.decision.prediction.event}. Graded automatically next step.</p>`+
+  a.signals.map(x=>`<div class="sig"><div class="lab"><span>${x.signal.replaceAll('_',' ')}</span>
+   <b>+${x.points} / ${x.max_points}</b></div>
+   <div class="bar"><i style="width:${x.points/x.max_points*100}%;background:${color(a.risk_score)}"></i></div>
+   <div class="ev">${x.evidence}</div></div>`).join("");
+ $("timeline").innerHTML=s.timeline.map(t=>`<div><span class="k k-${t.kind}">${t.kind.toUpperCase()}</span>${t.text}</div>`).join("")
+  ||'<p class="mut">—</p>';}
+$("step").onclick=async()=>render(await call("/api/step",{}));
+$("replay").onclick=async()=>render(await call("/api/replay",{}));
+$("reset").onclick=async()=>{selected=null;location.reload()};
+$("wallet").onclick=async()=>{$("walletout").textContent="reading Solana RPC…";
+ const r=await call("/api/wallet-report",{address:$("addr").value.trim()});
+ $("walletout").textContent=JSON.stringify(r,null,1).slice(0,4000)};
+(async()=>{render(await call("/api/state"));const s=await call("/api/sources");
+ $("foot").innerHTML=`Market data by <a href="https://www.coingecko.com">CoinGecko</a> in live mode ·
+  CoinGecko ${s.coingecko.configured?"key configured ("+s.coingecko.plan+")":"no key — demo replay"} ·
+  Solana RPC ${s.solana_rpc.url} (read-only) · Advice only, not financial advice; TailWatch cannot trade.`})();
+</script></body></html>

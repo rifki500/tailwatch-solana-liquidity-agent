@@ -1,0 +1,1033 @@
+{
+ "meta": {
+  "synthetic": true,
+  "label": "SYNTHETIC SAMPLE DATA \u2014 invented tokens, not live market data",
+  "step_hours": 6,
+  "generated_by": "tools/generate_demo.py (seeded, deterministic)"
+ },
+ "portfolio": {
+  "label": "SYNTHETIC DEMO PORTFOLIO \u2014 not a real wallet",
+  "holdings_usd_at_start": {
+   "synthetic-kopi": 4200,
+   "synthetic-sate": 6800,
+   "synthetic-bakso": 1500,
+   "synthetic-rendang": 900,
+   "synthetic-soto": 3600,
+   "synthetic-tempe": 2100,
+   "synthetic-gado": 1100,
+   "synthetic-nasi": 1800
+  }
+ },
+ "tokens": [
+  {
+   "id": "synthetic-kopi",
+   "symbol": "KOPI",
+   "name": "Kopi Protocol (synthetic)",
+   "archetype": "healthy_growth",
+   "pool_age_days_at_start": 210,
+   "chain": "solana",
+   "coingecko_id": null
+  },
+  {
+   "id": "synthetic-sate",
+   "symbol": "SATE",
+   "name": "SateSwap (synthetic)",
+   "archetype": "liquidity_bleed",
+   "pool_age_days_at_start": 96,
+   "chain": "solana",
+   "coingecko_id": null
+  },
+  {
+   "id": "synthetic-bakso",
+   "symbol": "BKS",
+   "name": "Bakso Chain (synthetic)",
+   "archetype": "wash_volume_spike",
+   "pool_age_days_at_start": 41,
+   "chain": "solana",
+   "coingecko_id": null
+  },
+  {
+   "id": "synthetic-rendang",
+   "symbol": "RNDG",
+   "name": "Rendang DAO (synthetic)",
+   "archetype": "thin_newborn_pool",
+   "pool_age_days_at_start": 2,
+   "chain": "solana",
+   "coingecko_id": null
+  },
+  {
+   "id": "synthetic-soto",
+   "symbol": "SOTO",
+   "name": "Soto Finance (synthetic)",
+   "archetype": "liquidity_cliff",
+   "pool_age_days_at_start": 150,
+   "chain": "solana",
+   "coingecko_id": null
+  },
+  {
+   "id": "synthetic-tempe",
+   "symbol": "TMPE",
+   "name": "Tempe Labs (synthetic)",
+   "archetype": "quiet_long_tail",
+   "pool_age_days_at_start": 340,
+   "chain": "solana",
+   "coingecko_id": null
+  },
+  {
+   "id": "synthetic-gado",
+   "symbol": "GADO",
+   "name": "Gado Games (synthetic)",
+   "archetype": "dead_pool",
+   "pool_age_days_at_start": 480,
+   "chain": "solana",
+   "coingecko_id": null
+  },
+  {
+   "id": "synthetic-nasi",
+   "symbol": "NASI",
+   "name": "Nasi Network (synthetic)",
+   "archetype": "recovery",
+   "pool_age_days_at_start": 68,
+   "chain": "solana",
+   "coingecko_id": null
+  }
+ ],
+ "snapshots": [
+  {
+   "index": 0,
+   "timestamp": "2026-12-12T00:00:00Z",
+   "assets": {
+    "synthetic-kopi": {
+     "price_usd": 0.849,
+     "liquidity_usd": 1862735.0,
+     "volume_24h_usd": 430244.97,
+     "market_cap_usd": 12107777.5,
+     "txns_24h": 461,
+     "holders": 17759,
+     "pool_age_days": 210.0
+    },
+    "synthetic-sate": {
+     "price_usd": 0.117586,
+     "liquidity_usd": 639983.79,
+     "volume_24h_usd": 111903.71,
+     "market_cap_usd": 4159894.64,
+     "txns_24h": 128,
+     "holders": 6740,
+     "pool_age_days": 96.0
+    },
+    "synthetic-bakso": {
+     "price_usd": 0.023557,
+     "liquidity_usd": 287331.34,
+     "volume_24h_usd": 89770.59,
+     "market_cap_usd": 1867653.71,
+     "txns_24h": 87,
+     "holders": 3029,
+     "pool_age_days": 41.0
+    },
+    "synthetic-rendang": {
+     "price_usd": 0.004069,
+     "liquidity_usd": 37860.42,
+     "volume_24h_usd": 31859.22,
+     "market_cap_usd": 246092.73,
+     "txns_24h": 34,
+     "holders": 404,
+     "pool_age_days": 2.0
+    },
+    "synthetic-soto": {
+     "price_usd": 0.359523,
+     "liquidity_usd": 915668.81,
+     "volume_24h_usd": 177938.79,
+     "market_cap_usd": 5951847.27,
+     "txns_24h": 218,
+     "holders": 9595,
+     "pool_age_days": 150.0
+    },
+    "synthetic-tempe": {
+     "price_usd": 0.06113,
+     "liquidity_usd": 412323.07,
+     "volume_24h_usd": 29463.63,
+     "market_cap_usd": 2680099.96,
+     "txns_24h": 31,
+     "holders": 5066,
+     "pool_age_days": 340.0
+    },
+    "synthetic-gado": {
+     "price_usd": 0.008912,
+     "liquidity_usd": 71717.08,
+     "volume_24h_usd": 1473.71,
+     "market_cap_usd": 466161.02,
+     "txns_24h": 3,
+     "holders": 1681,
+     "pool_age_days": 480.0
+    },
+    "synthetic-nasi": {
+     "price_usd": 0.194428,
+     "liquidity_usd": 515635.18,
+     "volume_24h_usd": 145372.52,
+     "market_cap_usd": 3351628.67,
+     "txns_24h": 157,
+     "holders": 7115,
+     "pool_age_days": 68.0
+    }
+   }
+  },
+  {
+   "index": 1,
+   "timestamp": "2026-12-12T06:00:00Z",
+   "assets": {
+    "synthetic-kopi": {
+     "price_usd": 0.869587,
+     "liquidity_usd": 1884586.54,
+     "volume_24h_usd": 462471.0,
+     "market_cap_usd": 12617306.89,
+     "txns_24h": 535,
+     "holders": 18086,
+     "pool_age_days": 210.25
+    },
+    "synthetic-sate": {
+     "price_usd": 0.115705,
+     "liquidity_usd": 616030.43,
+     "volume_24h_usd": 119014.93,
+     "market_cap_usd": 3964155.82,
+     "txns_24h": 138,
+     "holders": 6794,
+     "pool_age_days": 96.25
+    },
+    "synthetic-bakso": {
+     "price_usd": 0.025234,
+     "liquidity_usd": 286238.6,
+     "volume_24h_usd": 418385.14,
+     "market_cap_usd": 2009394.97,
+     "txns_24h": 444,
+     "holders": 3028,
+     "pool_age_days": 41.25
+    },
+    "synthetic-rendang": {
+     "price_usd": 0.005565,
+     "liquidity_usd": 43697.34,
+     "volume_24h_usd": 59306.85,
+     "market_cap_usd": 383444.16,
+     "txns_24h": 64,
+     "holders": 408,
+     "pool_age_days": 2.25
+    },
+    "synthetic-soto": {
+     "price_usd": 0.365667,
+     "liquidity_usd": 934242.51,
+     "volume_24h_usd": 180534.96,
+     "market_cap_usd": 6194027.84,
+     "txns_24h": 183,
+     "holders": 9579,
+     "pool_age_days": 150.25
+    },
+    "synthetic-tempe": {
+     "price_usd": 0.06131,
+     "liquidity_usd": 408619.52,
+     "volume_24h_usd": 23812.6,
+     "market_cap_usd": 2682587.15,
+     "txns_24h": 29,
+     "holders": 5048,
+     "pool_age_days": 340.25
+    },
+    "synthetic-gado": {
+     "price_usd": 0.00879,
+     "liquidity_usd": 70671.76,
+     "volume_24h_usd": 1071.35,
+     "market_cap_usd": 454772.78,
+     "txns_24h": 3,
+     "holders": 1713,
+     "pool_age_days": 480.25
+    },
+    "synthetic-nasi": {
+     "price_usd": 0.177709,
+     "liquidity_usd": 491533.59,
+     "volume_24h_usd": 178013.27,
+     "market_cap_usd": 2971320.55,
+     "txns_24h": 204,
+     "holders": 7259,
+     "pool_age_days": 68.25
+    }
+   }
+  },
+  {
+   "index": 2,
+   "timestamp": "2026-12-12T12:00:00Z",
+   "assets": {
+    "synthetic-kopi": {
+     "price_usd": 0.858398,
+     "liquidity_usd": 1906033.08,
+     "volume_24h_usd": 411240.83,
+     "market_cap_usd": 12636999.32,
+     "txns_24h": 416,
+     "holders": 18199,
+     "pool_age_days": 210.5
+    },
+    "synthetic-sate": {
+     "price_usd": 0.112477,
+     "liquidity_usd": 592730.54,
+     "volume_24h_usd": 139265.9,
+     "market_cap_usd": 3698638.57,
+     "txns_24h": 162,
+     "holders": 6832,
+     "pool_age_days": 96.5
+    },
+    "synthetic-bakso": {
+     "price_usd": 0.022014,
+     "liquidity_usd": 284311.89,
+     "volume_24h_usd": 751688.49,
+     "market_cap_usd": 1737145.65,
+     "txns_24h": 856,
+     "holders": 3044,
+     "pool_age_days": 41.5
+    },
+    "synthetic-rendang": {
+     "price_usd": 0.003307,
+     "liquidity_usd": 35236.16,
+     "volume_24h_usd": 40244.36,
+     "market_cap_usd": 183228.03,
+     "txns_24h": 38,
+     "holders": 418,
+     "pool_age_days": 2.5
+    },
+    "synthetic-soto": {
+     "price_usd": 0.357879,
+     "liquidity_usd": 913466.41,
+     "volume_24h_usd": 182523.37,
+     "market_cap_usd": 5996906.98,
+     "txns_24h": 225,
+     "holders": 9729,
+     "pool_age_days": 150.5
+    },
+    "synthetic-tempe": {
+     "price_usd": 0.060072,
+     "liquidity_usd": 407347.81,
+     "volume_24h_usd": 32698.18,
+     "market_cap_usd": 2621283.16,
+     "txns_24h": 33,
+     "holders": 5133,
+     "pool_age_days": 340.5
+    },
+    "synthetic-gado": {
+     "price_usd": 0.008801,
+     "liquidity_usd": 70787.19,
+     "volume_24h_usd": 1428.56,
+     "market_cap_usd": 450914.4,
+     "txns_24h": 3,
+     "holders": 1740,
+     "pool_age_days": 480.5
+    },
+    "synthetic-nasi": {
+     "price_usd": 0.164882,
+     "liquidity_usd": 449879.61,
+     "volume_24h_usd": 190659.21,
+     "market_cap_usd": 2514827.02,
+     "txns_24h": 195,
+     "holders": 7359,
+     "pool_age_days": 68.5
+    }
+   }
+  },
+  {
+   "index": 3,
+   "timestamp": "2026-12-12T18:00:00Z",
+   "assets": {
+    "synthetic-kopi": {
+     "price_usd": 0.904783,
+     "liquidity_usd": 1963995.26,
+     "volume_24h_usd": 486911.92,
+     "market_cap_usd": 13659587.03,
+     "txns_24h": 535,
+     "holders": 18491,
+     "pool_age_days": 210.75
+    },
+    "synthetic-sate": {
+     "price_usd": 0.11061,
+     "liquidity_usd": 562968.32,
+     "volume_24h_usd": 152526.93,
+     "market_cap_usd": 3439736.44,
+     "txns_24h": 165,
+     "holders": 6850,
+     "pool_age_days": 96.75
+    },
+    "synthetic-bakso": {
+     "price_usd": 0.026929,
+     "liquidity_usd": 292727.13,
+     "volume_24h_usd": 1120006.72,
+     "market_cap_usd": 2188135.3,
+     "txns_24h": 1189,
+     "holders": 3085,
+     "pool_age_days": 41.75
+    },
+    "synthetic-rendang": {
+     "price_usd": 0.006593,
+     "liquidity_usd": 48907.96,
+     "volume_24h_usd": 82140.81,
+     "market_cap_usd": 508642.78,
+     "txns_24h": 87,
+     "holders": 417,
+     "pool_age_days": 2.75
+    },
+    "synthetic-soto": {
+     "price_usd": 0.353341,
+     "liquidity_usd": 919366.01,
+     "volume_24h_usd": 181993.6,
+     "market_cap_usd": 5916120.27,
+     "txns_24h": 215,
+     "holders": 9744,
+     "pool_age_days": 150.75
+    },
+    "synthetic-tempe": {
+     "price_usd": 0.062274,
+     "liquidity_usd": 416275.37,
+     "volume_24h_usd": 28437.25,
+     "market_cap_usd": 2759905.7,
+     "txns_24h": 31,
+     "holders": 5189,
+     "pool_age_days": 340.75
+    },
+    "synthetic-gado": {
+     "price_usd": 0.008728,
+     "liquidity_usd": 70441.54,
+     "volume_24h_usd": 843.71,
+     "market_cap_usd": 448712.61,
+     "txns_24h": 3,
+     "holders": 1738,
+     "pool_age_days": 480.75
+    },
+    "synthetic-nasi": {
+     "price_usd": 0.159564,
+     "liquidity_usd": 422431.44,
+     "volume_24h_usd": 167572.59,
+     "market_cap_usd": 2251559.58,
+     "txns_24h": 169,
+     "holders": 7431,
+     "pool_age_days": 68.75
+    }
+   }
+  },
+  {
+   "index": 4,
+   "timestamp": "2026-12-13T00:00:00Z",
+   "assets": {
+    "synthetic-kopi": {
+     "price_usd": 0.930497,
+     "liquidity_usd": 1985128.31,
+     "volume_24h_usd": 515885.53,
+     "market_cap_usd": 14193667.42,
+     "txns_24h": 577,
+     "holders": 18728,
+     "pool_age_days": 211.0
+    },
+    "synthetic-sate": {
+     "price_usd": 0.105307,
+     "liquidity_usd": 520836.28,
+     "volume_24h_usd": 157056.9,
+     "market_cap_usd": 3046892.24,
+     "txns_24h": 158,
+     "holders": 6928,
+     "pool_age_days": 97.0
+    },
+    "synthetic-bakso": {
+     "price_usd": 0.021479,
+     "liquidity_usd": 290176.42,
+     "volume_24h_usd": 1262910.49,
+     "market_cap_usd": 1735254.99,
+     "txns_24h": 1495,
+     "holders": 3140,
+     "pool_age_days": 42.0
+    },
+    "synthetic-rendang": {
+     "price_usd": 0.004339,
+     "liquidity_usd": 39732.24,
+     "volume_24h_usd": 48798.84,
+     "market_cap_usd": 271172.54,
+     "txns_24h": 53,
+     "holders": 423,
+     "pool_age_days": 3.0
+    },
+    "synthetic-soto": {
+     "price_usd": 0.366805,
+     "liquidity_usd": 935852.09,
+     "volume_24h_usd": 205727.89,
+     "market_cap_usd": 6265529.74,
+     "txns_24h": 233,
+     "holders": 9841,
+     "pool_age_days": 151.0
+    },
+    "synthetic-tempe": {
+     "price_usd": 0.061532,
+     "liquidity_usd": 406398.59,
+     "volume_24h_usd": 25561.54,
+     "market_cap_usd": 2641590.83,
+     "txns_24h": 24,
+     "holders": 5228,
+     "pool_age_days": 341.0
+    },
+    "synthetic-gado": {
+     "price_usd": 0.008618,
+     "liquidity_usd": 69582.06,
+     "volume_24h_usd": 1262.02,
+     "market_cap_usd": 438714.89,
+     "txns_24h": 3,
+     "holders": 1751,
+     "pool_age_days": 481.0
+    },
+    "synthetic-nasi": {
+     "price_usd": 0.155741,
+     "liquidity_usd": 412645.17,
+     "volume_24h_usd": 119740.12,
+     "market_cap_usd": 2172576.82,
+     "txns_24h": 141,
+     "holders": 7488,
+     "pool_age_days": 69.0
+    }
+   }
+  },
+  {
+   "index": 5,
+   "timestamp": "2026-12-13T06:00:00Z",
+   "assets": {
+    "synthetic-kopi": {
+     "price_usd": 0.901973,
+     "liquidity_usd": 1991697.85,
+     "volume_24h_usd": 399508.26,
+     "market_cap_usd": 13981718.91,
+     "txns_24h": 484,
+     "holders": 18717,
+     "pool_age_days": 211.25
+    },
+    "synthetic-sate": {
+     "price_usd": 0.100941,
+     "liquidity_usd": 483377.79,
+     "volume_24h_usd": 162735.98,
+     "market_cap_usd": 2702081.85,
+     "txns_24h": 195,
+     "holders": 7040,
+     "pool_age_days": 97.25
+    },
+    "synthetic-bakso": {
+     "price_usd": 0.028094,
+     "liquidity_usd": 281115.55,
+     "volume_24h_usd": 1373992.06,
+     "market_cap_usd": 2192701.29,
+     "txns_24h": 1426,
+     "holders": 3179,
+     "pool_age_days": 42.25
+    },
+    "synthetic-rendang": {
+     "price_usd": 0.002542,
+     "liquidity_usd": 29890.73,
+     "volume_24h_usd": 28222.68,
+     "market_cap_usd": 120459.64,
+     "txns_24h": 33,
+     "holders": 430,
+     "pool_age_days": 3.25
+    },
+    "synthetic-soto": {
+     "price_usd": 0.352113,
+     "liquidity_usd": 897119.47,
+     "volume_24h_usd": 225950.25,
+     "market_cap_usd": 5714651.02,
+     "txns_24h": 280,
+     "holders": 9967,
+     "pool_age_days": 151.25
+    },
+    "synthetic-tempe": {
+     "price_usd": 0.06213,
+     "liquidity_usd": 410344.45,
+     "volume_24h_usd": 27770.9,
+     "market_cap_usd": 2693911.31,
+     "txns_24h": 32,
+     "holders": 5347,
+     "pool_age_days": 341.25
+    },
+    "synthetic-gado": {
+     "price_usd": 0.008612,
+     "liquidity_usd": 68036.8,
+     "volume_24h_usd": 657.22,
+     "market_cap_usd": 424549.63,
+     "txns_24h": 3,
+     "holders": 1790,
+     "pool_age_days": 481.25
+    },
+    "synthetic-nasi": {
+     "price_usd": 0.164647,
+     "liquidity_usd": 435465.55,
+     "volume_24h_usd": 117218.74,
+     "market_cap_usd": 2405947.16,
+     "txns_24h": 142,
+     "holders": 7558,
+     "pool_age_days": 69.25
+    }
+   }
+  },
+  {
+   "index": 6,
+   "timestamp": "2026-12-13T12:00:00Z",
+   "assets": {
+    "synthetic-kopi": {
+     "price_usd": 0.958198,
+     "liquidity_usd": 2046010.62,
+     "volume_24h_usd": 563102.18,
+     "market_cap_usd": 15160938.69,
+     "txns_24h": 580,
+     "holders": 18781,
+     "pool_age_days": 211.5
+    },
+    "synthetic-sate": {
+     "price_usd": 0.095141,
+     "liquidity_usd": 433078.79,
+     "volume_24h_usd": 157481.75,
+     "market_cap_usd": 2280159.83,
+     "txns_24h": 176,
+     "holders": 7070,
+     "pool_age_days": 97.5
+    },
+    "synthetic-bakso": {
+     "price_usd": 0.020866,
+     "liquidity_usd": 282233.41,
+     "volume_24h_usd": 1183291.06,
+     "market_cap_usd": 1651065.45,
+     "txns_24h": 1354,
+     "holders": 3161,
+     "pool_age_days": 42.5
+    },
+    "synthetic-rendang": {
+     "price_usd": 0.004916,
+     "liquidity_usd": 41676.67,
+     "volume_24h_usd": 49603.41,
+     "market_cap_usd": 325078.03,
+     "txns_24h": 55,
+     "holders": 434,
+     "pool_age_days": 3.5
+    },
+    "synthetic-soto": {
+     "price_usd": 0.340701,
+     "liquidity_usd": 856650.34,
+     "volume_24h_usd": 270210.5,
+     "market_cap_usd": 5289815.85,
+     "txns_24h": 307,
+     "holders": 10078,
+     "pool_age_days": 151.5
+    },
+    "synthetic-tempe": {
+     "price_usd": 0.062444,
+     "liquidity_usd": 416629.33,
+     "volume_24h_usd": 33172.94,
+     "market_cap_usd": 2789333.36,
+     "txns_24h": 34,
+     "holders": 5370,
+     "pool_age_days": 341.5
+    },
+    "synthetic-gado": {
+     "price_usd": 0.008416,
+     "liquidity_usd": 67515.19,
+     "volume_24h_usd": 1024.65,
+     "market_cap_usd": 416906.3,
+     "txns_24h": 3,
+     "holders": 1810,
+     "pool_age_days": 481.5
+    },
+    "synthetic-nasi": {
+     "price_usd": 0.176718,
+     "liquidity_usd": 465058.0,
+     "volume_24h_usd": 132011.61,
+     "market_cap_usd": 2781046.84,
+     "txns_24h": 160,
+     "holders": 7567,
+     "pool_age_days": 69.5
+    }
+   }
+  },
+  {
+   "index": 7,
+   "timestamp": "2026-12-13T18:00:00Z",
+   "assets": {
+    "synthetic-kopi": {
+     "price_usd": 0.996613,
+     "liquidity_usd": 2103986.71,
+     "volume_24h_usd": 572884.9,
+     "market_cap_usd": 16137578.07,
+     "txns_24h": 620,
+     "holders": 19140,
+     "pool_age_days": 211.75
+    },
+    "synthetic-sate": {
+     "price_usd": 0.088508,
+     "liquidity_usd": 381253.05,
+     "volume_24h_usd": 159345.37,
+     "market_cap_usd": 1883390.07,
+     "txns_24h": 167,
+     "holders": 7246,
+     "pool_age_days": 97.75
+    },
+    "synthetic-bakso": {
+     "price_usd": 0.026251,
+     "liquidity_usd": 275079.41,
+     "volume_24h_usd": 845520.59,
+     "market_cap_usd": 2002578.1,
+     "txns_24h": 902,
+     "holders": 3228,
+     "pool_age_days": 42.75
+    },
+    "synthetic-rendang": {
+     "price_usd": 0.003459,
+     "liquidity_usd": 32261.72,
+     "volume_24h_usd": 35443.54,
+     "market_cap_usd": 178246.0,
+     "txns_24h": 38,
+     "holders": 435,
+     "pool_age_days": 3.75
+    },
+    "synthetic-soto": {
+     "price_usd": 0.321572,
+     "liquidity_usd": 802892.72,
+     "volume_24h_usd": 356868.19,
+     "market_cap_usd": 4696922.41,
+     "txns_24h": 375,
+     "holders": 10175,
+     "pool_age_days": 151.75
+    },
+    "synthetic-tempe": {
+     "price_usd": 0.06246,
+     "liquidity_usd": 415688.84,
+     "volume_24h_usd": 30189.27,
+     "market_cap_usd": 2756017.01,
+     "txns_24h": 31,
+     "holders": 5424,
+     "pool_age_days": 341.75
+    },
+    "synthetic-gado": {
+     "price_usd": 0.008403,
+     "liquidity_usd": 66607.58,
+     "volume_24h_usd": 821.08,
+     "market_cap_usd": 411301.81,
+     "txns_24h": 3,
+     "holders": 1807,
+     "pool_age_days": 481.75
+    },
+    "synthetic-nasi": {
+     "price_usd": 0.192262,
+     "liquidity_usd": 501757.06,
+     "volume_24h_usd": 153040.36,
+     "market_cap_usd": 3261420.89,
+     "txns_24h": 178,
+     "holders": 7726,
+     "pool_age_days": 69.75
+    }
+   }
+  },
+  {
+   "index": 8,
+   "timestamp": "2026-12-14T00:00:00Z",
+   "assets": {
+    "synthetic-kopi": {
+     "price_usd": 0.972976,
+     "liquidity_usd": 2111341.1,
+     "volume_24h_usd": 463316.13,
+     "market_cap_usd": 15919511.89,
+     "txns_24h": 536,
+     "holders": 19138,
+     "pool_age_days": 212.0
+    },
+    "synthetic-sate": {
+     "price_usd": 0.08242,
+     "liquidity_usd": 336399.91,
+     "volume_24h_usd": 149200.92,
+     "market_cap_usd": 1530619.59,
+     "txns_24h": 166,
+     "holders": 7174,
+     "pool_age_days": 98.0
+    },
+    "synthetic-bakso": {
+     "price_usd": 0.020472,
+     "liquidity_usd": 269027.79,
+     "volume_24h_usd": 497652.95,
+     "market_cap_usd": 1538838.96,
+     "txns_24h": 550,
+     "holders": 3229,
+     "pool_age_days": 43.0
+    },
+    "synthetic-rendang": {
+     "price_usd": 0.005909,
+     "liquidity_usd": 47386.21,
+     "volume_24h_usd": 63883.32,
+     "market_cap_usd": 446615.03,
+     "txns_24h": 71,
+     "holders": 439,
+     "pool_age_days": 4.0
+    },
+    "synthetic-soto": {
+     "price_usd": 0.172214,
+     "liquidity_usd": 377230.16,
+     "volume_24h_usd": 721523.95,
+     "market_cap_usd": 1176958.1,
+     "txns_24h": 726,
+     "holders": 10197,
+     "pool_age_days": 152.0
+    },
+    "synthetic-tempe": {
+     "price_usd": 0.063504,
+     "liquidity_usd": 417107.86,
+     "volume_24h_usd": 33376.66,
+     "market_cap_usd": 2819649.13,
+     "txns_24h": 39,
+     "holders": 5513,
+     "pool_age_days": 342.0
+    },
+    "synthetic-gado": {
+     "price_usd": 0.008388,
+     "liquidity_usd": 66556.26,
+     "volume_24h_usd": 636.2,
+     "market_cap_usd": 406658.75,
+     "txns_24h": 3,
+     "holders": 1854,
+     "pool_age_days": 482.0
+    },
+    "synthetic-nasi": {
+     "price_usd": 0.207409,
+     "liquidity_usd": 537855.58,
+     "volume_24h_usd": 158831.67,
+     "market_cap_usd": 3775746.17,
+     "txns_24h": 179,
+     "holders": 7750,
+     "pool_age_days": 70.0
+    }
+   }
+  },
+  {
+   "index": 9,
+   "timestamp": "2026-12-14T06:00:00Z",
+   "assets": {
+    "synthetic-kopi": {
+     "price_usd": 1.028103,
+     "liquidity_usd": 2145892.79,
+     "volume_24h_usd": 520425.3,
+     "market_cap_usd": 16877446.79,
+     "txns_24h": 541,
+     "holders": 19462,
+     "pool_age_days": 212.25
+    },
+    "synthetic-sate": {
+     "price_usd": 0.076449,
+     "liquidity_usd": 301458.35,
+     "volume_24h_usd": 141705.1,
+     "market_cap_usd": 1273661.53,
+     "txns_24h": 147,
+     "holders": 7249,
+     "pool_age_days": 98.25
+    },
+    "synthetic-bakso": {
+     "price_usd": 0.022155,
+     "liquidity_usd": 256319.74,
+     "volume_24h_usd": 234947.16,
+     "market_cap_usd": 1582774.39,
+     "txns_24h": 255,
+     "holders": 3266,
+     "pool_age_days": 43.25
+    },
+    "synthetic-rendang": {
+     "price_usd": 0.006955,
+     "liquidity_usd": 52791.0,
+     "volume_24h_usd": 61083.81,
+     "market_cap_usd": 583340.55,
+     "txns_24h": 72,
+     "holders": 449,
+     "pool_age_days": 4.25
+    },
+    "synthetic-soto": {
+     "price_usd": 0.139394,
+     "liquidity_usd": 302116.54,
+     "volume_24h_usd": 236571.3,
+     "market_cap_usd": 765865.43,
+     "txns_24h": 277,
+     "holders": 10337,
+     "pool_age_days": 152.25
+    },
+    "synthetic-tempe": {
+     "price_usd": 0.063424,
+     "liquidity_usd": 419853.43,
+     "volume_24h_usd": 29346.64,
+     "market_cap_usd": 2865499.66,
+     "txns_24h": 31,
+     "holders": 5526,
+     "pool_age_days": 342.25
+    },
+    "synthetic-gado": {
+     "price_usd": 0.008293,
+     "liquidity_usd": 65263.76,
+     "volume_24h_usd": 929.03,
+     "market_cap_usd": 394519.43,
+     "txns_24h": 3,
+     "holders": 1855,
+     "pool_age_days": 482.25
+    },
+    "synthetic-nasi": {
+     "price_usd": 0.220873,
+     "liquidity_usd": 577008.5,
+     "volume_24h_usd": 155749.76,
+     "market_cap_usd": 4275632.98,
+     "txns_24h": 162,
+     "holders": 7798,
+     "pool_age_days": 70.25
+    }
+   }
+  },
+  {
+   "index": 10,
+   "timestamp": "2026-12-14T12:00:00Z",
+   "assets": {
+    "synthetic-kopi": {
+     "price_usd": 1.057114,
+     "liquidity_usd": 2236268.3,
+     "volume_24h_usd": 543723.49,
+     "market_cap_usd": 18169679.94,
+     "txns_24h": 604,
+     "holders": 19738,
+     "pool_age_days": 212.5
+    },
+    "synthetic-sate": {
+     "price_usd": 0.070696,
+     "liquidity_usd": 268110.18,
+     "volume_24h_usd": 138413.05,
+     "market_cap_usd": 1063056.86,
+     "txns_24h": 155,
+     "holders": 7404,
+     "pool_age_days": 98.5
+    },
+    "synthetic-bakso": {
+     "price_usd": 0.019547,
+     "liquidity_usd": 244527.49,
+     "volume_24h_usd": 128397.61,
+     "market_cap_usd": 1335120.1,
+     "txns_24h": 163,
+     "holders": 3313,
+     "pool_age_days": 43.5
+    },
+    "synthetic-rendang": {
+     "price_usd": 0.005781,
+     "liquidity_usd": 49735.58,
+     "volume_24h_usd": 47538.81,
+     "market_cap_usd": 452593.78,
+     "txns_24h": 53,
+     "holders": 450,
+     "pool_age_days": 4.5
+    },
+    "synthetic-soto": {
+     "price_usd": 0.1284,
+     "liquidity_usd": 266742.1,
+     "volume_24h_usd": 134264.99,
+     "market_cap_usd": 624176.51,
+     "txns_24h": 133,
+     "holders": 10584,
+     "pool_age_days": 152.5
+    },
+    "synthetic-tempe": {
+     "price_usd": 0.063545,
+     "liquidity_usd": 416909.36,
+     "volume_24h_usd": 33198.75,
+     "market_cap_usd": 2818307.27,
+     "txns_24h": 38,
+     "holders": 5579,
+     "pool_age_days": 342.5
+    },
+    "synthetic-gado": {
+     "price_usd": 0.008227,
+     "liquidity_usd": 64932.68,
+     "volume_24h_usd": 624.58,
+     "market_cap_usd": 388297.43,
+     "txns_24h": 3,
+     "holders": 1858,
+     "pool_age_days": 482.5
+    },
+    "synthetic-nasi": {
+     "price_usd": 0.225762,
+     "liquidity_usd": 594179.63,
+     "volume_24h_usd": 149105.04,
+     "market_cap_usd": 4557357.76,
+     "txns_24h": 166,
+     "holders": 7943,
+     "pool_age_days": 70.5
+    }
+   }
+  },
+  {
+   "index": 11,
+   "timestamp": "2026-12-14T18:00:00Z",
+   "assets": {
+    "synthetic-kopi": {
+     "price_usd": 1.059918,
+     "liquidity_usd": 2235360.72,
+     "volume_24h_usd": 514912.14,
+     "market_cap_usd": 18452902.74,
+     "txns_24h": 605,
+     "holders": 19702,
+     "pool_age_days": 212.75
+    },
+    "synthetic-sate": {
+     "price_usd": 0.068095,
+     "liquidity_usd": 241295.82,
+     "volume_24h_usd": 122473.0,
+     "market_cap_usd": 909685.24,
+     "txns_24h": 134,
+     "holders": 7419,
+     "pool_age_days": 98.75
+    },
+    "synthetic-bakso": {
+     "price_usd": 0.02057,
+     "liquidity_usd": 238086.5,
+     "volume_24h_usd": 90549.0,
+     "market_cap_usd": 1361854.78,
+     "txns_24h": 107,
+     "holders": 3377,
+     "pool_age_days": 43.75
+    },
+    "synthetic-rendang": {
+     "price_usd": 0.007539,
+     "liquidity_usd": 58835.14,
+     "volume_24h_usd": 63976.61,
+     "market_cap_usd": 707492.56,
+     "txns_24h": 73,
+     "holders": 452,
+     "pool_age_days": 4.75
+    },
+    "synthetic-soto": {
+     "price_usd": 0.121519,
+     "liquidity_usd": 246617.18,
+     "volume_24h_usd": 92991.37,
+     "market_cap_usd": 545023.97,
+     "txns_24h": 95,
+     "holders": 10581,
+     "pool_age_days": 152.75
+    },
+    "synthetic-tempe": {
+     "price_usd": 0.064931,
+     "liquidity_usd": 426857.19,
+     "volume_24h_usd": 30316.9,
+     "market_cap_usd": 2941046.04,
+     "txns_24h": 31,
+     "holders": 5585,
+     "pool_age_days": 342.75
+    },
+    "synthetic-gado": {
+     "price_usd": 0.008085,
+     "liquidity_usd": 63542.8,
+     "volume_24h_usd": 796.71,
+     "market_cap_usd": 375855.66,
+     "txns_24h": 3,
+     "holders": 1899,
+     "pool_age_days": 482.75
+    },
+    "synthetic-nasi": {
+     "price_usd": 0.235937,
+     "liquidity_usd": 619179.9,
+     "volume_24h_usd": 149129.02,
+     "market_cap_usd": 4910096.61,
+     "txns_24h": 178,
+     "holders": 7929,
+     "pool_age_days": 70.75
+    }
+   }
+  }
+ ]
+}

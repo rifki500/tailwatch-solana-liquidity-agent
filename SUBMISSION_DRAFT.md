@@ -6,9 +6,14 @@
 
 ## Links
 
+- Main submission link: https://github.com/rifki500/tailwatch-solana-liquidity-agent
+  (the Superteam form accepts a demo, website or GitHub repository; there is
+  no separate deployment yet)
 - Public GitHub repository: https://github.com/rifki500/tailwatch-solana-liquidity-agent
-- Live app / demo: `{{DEMO_URL_NOT_DEPLOYED_YET}}`
-- Demo video (2:40, captions, synthetic replay): `{{VIDEO_URL_NOT_UPLOADED_YET}}`
+- Live app / demo: not deployed; use the public repository above as the main
+  submission link
+- Demo video (2:40, captions, synthetic replay, unlisted / anyone with the
+  link): https://youtu.be/Zb1jf5gG8N4
 - Screenshots: `docs/screenshots/01-loop.png`, `02-evidence.png`,
   `03-evaluation.png` in the repository
 

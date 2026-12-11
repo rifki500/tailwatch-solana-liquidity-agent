@@ -203,10 +203,12 @@ not included until the live-mode checklist below passes with the owner's key.
 
 ![Self-evaluation after the full synthetic replay, with Brier score and timeline](docs/screenshots/03-evaluation.png)
 
-A 2:40 captioned demo video built from the real local UI is at
+Watch the 2:40 captioned demo video, built from the real local UI, at
+[https://youtu.be/Zb1jf5gG8N4](https://youtu.be/Zb1jf5gG8N4) (unlisted;
+anyone with the link can view it). The same file is in this repository at
 `docs/video/tailwatch-demo.mp4`. It is silent by design, labels the replay
-synthetic throughout, and states that live mode is not yet verified without
-the owner's key.
+synthetic throughout, and states that live mode is still waiting for
+verification with the owner's key.
 
 ## Live-mode checklist (before claiming "live")
 

@@ -1,6 +1,8 @@
-# Submission checklist — local package ready, external steps pending
+# Submission checklist — public repo pushed, submission pending
 
-No GitHub push, deployment, video upload or Superteam submission has happened.
+Public GitHub repo is pushed:
+https://github.com/rifki500/tailwatch-solana-liquidity-agent
+No deployment, separate video upload or Superteam submission has happened yet.
 Live CoinGecko mode is implemented and unit-tested, but not yet verified with
 the owner's key.
 
@@ -28,13 +30,17 @@ the owner's key.
 - [x] Fresh-copy test without `.env`: README server command, UI/API step and
       replay, 20 tests, and byte-identical demo regeneration all pass.
 - [x] Secret scan local package: no `.env`, keys, tokens, claim codes, private
-      keys or secret arrays found. Repeat immediately before any push.
-- [x] Draft Superteam submission text in `SUBMISSION_DRAFT.md`, with clear
-      placeholders for repo/demo/video URLs that do not exist yet.
+      keys or secret arrays found. Repeated immediately before the first push
+      (only false positives: empty example key, public Solana program IDs,
+      one-character dummy keys in tests); 20 tests re-run and passing.
+- [x] Draft Superteam submission text in `SUBMISSION_DRAFT.md`; GitHub URL is
+      real, demo/video URLs remain clear placeholders until they exist.
 
 ## Publish + submit (explicit owner approval each step)
-- [ ] Public GitHub repo; push. Optional live demo deployment (key server-side
-      only, or demo-mode deployment with no key at all).
+- [x] Public GitHub repo pushed with owner approval:
+      https://github.com/rifki500/tailwatch-solana-liquidity-agent
+- [ ] Optional live demo deployment (key server-side only, or demo-mode
+      deployment with no key at all).
 - [ ] Upload video and replace draft placeholders with real URLs only.
 - [ ] Submission form: repo, live/demo link, video, description matching
       README claims exactly (synthetic demo labelled, live status accurate).

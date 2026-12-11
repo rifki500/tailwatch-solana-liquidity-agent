@@ -6,7 +6,7 @@
 
 ## Links
 
-- Public GitHub repository: `{{GITHUB_REPO_URL_NOT_CREATED_YET}}`
+- Public GitHub repository: https://github.com/rifki500/tailwatch-solana-liquidity-agent
 - Live app / demo: `{{DEMO_URL_NOT_DEPLOYED_YET}}`
 - Demo video (2:40, captions, synthetic replay): `{{VIDEO_URL_NOT_UPLOADED_YET}}`
 - Screenshots: `docs/screenshots/01-loop.png`, `02-evidence.png`,
